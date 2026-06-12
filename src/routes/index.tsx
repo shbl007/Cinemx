@@ -540,7 +540,7 @@ function FaqSection() {
           <div className="md:col-span-4">
             <SectionLabel index="08" label="FAQ" />
             <h2 className="mt-6 font-display leading-[0.95] text-[clamp(2.25rem,5vw,4rem)]">
-              QUESTIONS, <br /> ANSWERED.
+              QUESTIONS, <br />ANSWERED.
             </h2>
           </div>
           <div className="md:col-span-8">
